@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="./src/css/home.css">
+
+    <title>Home - Yafa Relief</title>
+</head>
+
+<body>
+    <header>
+        <div class="top-header-bar">
+            <div class="container d-flex justify-content-between align-items-center">
+                <div class="top-header-contact d-flex align-items-center gap-3">
+                    <a href="mailto:Info@yafarelief.org"><img src="./src/icons/mage_email.svg"
+                            alt="">Info@yafarelief.org</a>
+                    <a href="tel:+1 (888) 222-0160" class="ms-3"><img src="./src/icons/solar_phone-linear.svg" alt="">+1
+                        (888) 222-0160</a>
+                </div>
+                <div class="d-flex justify-content-end align-items-center gap-3 top-header-icons">
+                    <a href="#"><img src="./src/icons/top-facebook.svg" alt=""></a>
+                    <a href="#"><img src="./src/icons/youtube-filled.svg" alt=""></a>
+                    <a href="#"><img src="./src/icons/top-twitter.svg" alt=""></a>
+                    <a href="#"><img src="./src/icons/instagram-fill.svg" alt=""></a>
+                </div>
+            </div>
+        </div>
+        <div class="main-header">
+            <div class="container d-flex justify-content-between align-items-center">
+                <div class="header-logo">
+                    <img src="./src/images/header-logo.png" alt="" class="main-header-logo">
+                    <button type="button" class="mobile-menu-trigger" id="mobileMenuTrigger" aria-label="Open menu"
+                        aria-expanded="false">
+                        <img src="./src/images/menubar.png" alt="">
+                    </button>
+                </div>
+                <div class="header-menu">
+                    <ul class="p-0 m-0">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our News</a></li>
+                        <li><a href="#">Blogs</a></li>
+                        <li><a href="#">Our Programs</a></li>
+                        <li><a href="#">Our Policies</a></li>
+                        <li><a href="#">Donate</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                    <img src="./src/images/header-logo.png" alt="" class="mobile-header-logo">
+                </div>
+                <div class="header-btns d-flex justify-content-end align-items-center gap-3">
+                    <div class="language-dropdown">
+                        <button class="language-dropdown-toggle" type="button" aria-expanded="false"
+                            aria-haspopup="true" id="languageDropdownToggle">
+                            <img src="./src/icons/english-flag.svg" alt="" class="language-flag-icon">
+                            <span class="language-code">EN</span>
+                            <svg class="language-caret" width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <ul class="language-dropdown-menu" id="languageDropdownMenu">
+                            <li><a href="#" data-lang="en" class="active">English</a></li>
+                            <li><a href="#" data-lang="ar">العربية</a></li>
+                            <li><a href="#" data-lang="ur">اردو</a></li>
+                        </ul>
+                    </div>
+                    <button class="header-cart-btn position-relative"><img src="./src/images/cart.png" alt="">
+                        <span>0</span></button>
+                    <button class="donate d-flex align-items-center justify-content-center gap-2">Donate <img
+                            src="./src/icons/header-arrow.svg" alt=""></button>
+                </div>
+            </div>
+        </div>
+        <div class="mobile-menu-overlay" id="mobileMenuOverlay" aria-hidden="true"></div>
+        <div class="mobile-menu-panel" id="mobileMenuPanel" aria-hidden="true">
+            <div class="mobile-menu-panel-inner">
+                <div>
+                    <img src="./src/images/header-logo.png" alt="" class="menu-logo">
+                    <button type="button" class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 7L7 21M7 7L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+                <nav class="mobile-menu-nav">
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our News</a></li>
+                        <li><a href="#">Blogs</a></li>
+                        <li><a href="#">Our Programs</a></li>
+                        <li><a href="#">Our Policies</a></li>
+                        <li><a href="#">Donate</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="home-hero">
+        <div class="container">
+
+        </div>
+    </section>
+
+    <section class="commitment-section">
+        <div class="container position-relative">
+            <div class="row">
+                <div class="col-lg-6 mt-lg-0 mt-5">
+                    <img src="./src/images/commitment.png" alt="" class="commitment-img">
+                </div>
+                <div class="col-lg-6">
+                    <h5 class="section-badge">A COMMITMENT TO ACTION</h5>
+                    <h2>
+                        Yafa Relief is a grassroots non-profit providing life-saving support across Palestine’s
+                        vulnerable communities.
+                    </h2>
+                    <div class="commitment-section-info-box d-flex align-items-center gap-3 my-4">
+                        <img src="./src/icons/rocket-icon.svg" alt="Rocket Icon">
+                        <p class="global-text">
+                            As a dedicated charity, we provide swift disaster response, delivering timely aid to those
+                            affected by conflict and emergencies.
+                        </p>
+                    </div>
+                    <p class="global-text">
+                        We deliver vital support to refugees and families affected by conflict and displacement,
+                        restoring dignity, stability, and hope.
+                    </p>
+                    <a href="#" class="btn d-flex justify-content-center align-items-center mt-4">About Us <img
+                            src="./src/icons/btn-arrow.svg" alt=""></a>
+                </div>
+            </div>
+            <img src="./src/images/pink-sun.png" alt="" class="commitment-sun">
+        </div>
+    </section>
+
+    <section class="objectives-section">
+        <div class="container">
+            <h5 class="section-badge text-center">OUR OBJECTIVES</h5>
+            <h2 class="h2-title text-capitalize objectives-section-title">Yafa Relief is Dedicated to <span>Provide
+                    Support</span></h2>
+            <div class="row mt-5 objective-boxes">
+                <div class="col-lg-4 col-md-6">
+                    <div class="objectives-section-box">
+                        <img src="./src/images/objective-box-1.png" alt="">
+                        <h3 class="h3-title mt-2 mb-3">Emergency Life-Saving Relief</h3>
+                        <p class="global-text">
+                            We deliver urgent aid including food, clean water, medical supplies, and survival essentials
+                            to families in crisis.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="objectives-section-box">
+                        <img src="./src/images/objective-box-2.png" alt="">
+                        <h3 class="h3-title mt-2 mb-3">Family & Economic Support</h3>
+                        <p class="global-text">
+                            We support vulnerable families through care programs that restore stability, ease financial
+                            strain, and rebuild hope.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="objectives-section-box">
+                        <img src="./src/images/objective-box-3.png" alt="">
+                        <h3 class="h3-title mt-2 mb-3">Transparent Humanitarian Aid</h3>
+                        <p class="global-text">
+                            Every donation is managed responsibly, ensuring support reaches those who need it most with
+                            clarity and trust.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="objectives-section-box">
+                        <img src="./src/images/objective-box-4.png" alt="">
+                        <h3 class="h3-title mt-2 mb-3">Emergency Life-Saving Relief</h3>
+                        <p class="global-text">
+                            Every donation is managed responsibly, ensuring support reaches those who need it most with
+                            clarity and trust.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="objectives-section-box">
+                        <img src="./src/images/objective-box-5.png" alt="">
+                        <h3 class="h3-title mt-2 mb-3">Global Solidarity & Hope</h3>
+                        <p class="global-text">
+                            Every donation is managed responsibly, ensuring support reaches those who need it most with
+                            clarity and trust.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="objective-donate-box">
+                        <h3>Your support delivers food, clean water, & life-saving aid.</h3>
+                        <a href="#" class="btn d-flex align-items-center justify-content-center mt-3">Donate Now <img
+                                src="./src/icons/btn-arrow-black.svg" alt=""></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="supporting-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7">
+                    <h5 class="section-badge">OUR CAUSES</h5>
+                    <h2 class="h2-title">Supporting communities <span>humanitarian</span> causes</h2>
+                </div>
+                <div class="col-lg-5">
+                    <p class="global-text">
+                        We focus on impactful causes that address urgent community needs — from healthcare and education
+                        to food security. Our programs are designed to deliver immediate relief while building
+                        sustainable pathways for long-term stability and lasting change.
+                    </p>
+                </div>
+            </div>
+            <div class="row mt-5 supporting-boxes">
+                <div class="col-lg-4 col-md-6">
+                    <div class="supporting-section-box">
+                        <img src="./src/images/supporting-img.png" alt="" class="supporting-box-img">
+                        <h3 class="h3-title my-4">The Orphan Lifeline: Provide Provide Provide</h3>
+                        <div class="d-flex justify-content-between align-items-center supporting-box-info">
+                            <div>
+                                <h6 class="mb-0">Goals</h6>
+                                <span>$30,000</span>
+                            </div>
+                            <div></div>
+                            <div>
+                                <h6 class="mb-0">Raises</h6>
+                                <span>$30,000</span>
+                            </div>
+                            <div></div>
+                            <div>
+                                <h6 class="mb-0">To Go</h6>
+                                <span>$0,000</span>
+                            </div>
+                        </div>
+                        <a href="#" class="btn d-flex justify-content-center align-items-center mt-3">Donate Now <img
+                                src="./src/icons/btn-arrow.svg" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="supporting-section-box">
+                        <img src="./src/images/supporting-img.png" alt="" class="supporting-box-img">
+                        <h3 class="h3-title my-4">The Orphan Lifeline: Provide Provide Provide</h3>
+                        <div class="d-flex justify-content-between align-items-center supporting-box-info">
+                            <div>
+                                <h6 class="mb-0">Goals</h6>
+                                <span>$30,000</span>
+                            </div>
+                            <div></div>
+                            <div>
+                                <h6 class="mb-0">Raises</h6>
+                                <span>$30,000</span>
+                            </div>
+                            <div></div>
+                            <div>
+                                <h6 class="mb-0">To Go</h6>
+                                <span>$0,000</span>
+                            </div>
+                        </div>
+                        <a href="#" class="btn d-flex justify-content-center align-items-center mt-3">Donate Now <img
+                                src="./src/icons/btn-arrow.svg" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="supporting-section-box">
+                        <img src="./src/images/supporting-img.png" alt="" class="supporting-box-img">
+                        <h3 class="h3-title my-4">The Orphan Lifeline: Provide Provide Provide</h3>
+                        <div class="d-flex justify-content-between align-items-center supporting-box-info">
+                            <div>
+                                <h6 class="mb-0">Goals</h6>
+                                <span>$30,000</span>
+                            </div>
+                            <div></div>
+                            <div>
+                                <h6 class="mb-0">Raises</h6>
+                                <span>$30,000</span>
+                            </div>
+                            <div></div>
+                            <div>
+                                <h6 class="mb-0">To Go</h6>
+                                <span>$0,000</span>
+                            </div>
+                        </div>
+                        <a href="#" class="btn d-flex justify-content-center align-items-center mt-3">Donate Now <img
+                                src="./src/icons/btn-arrow.svg" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="supporting-section-box">
+                        <img src="./src/images/supporting-img.png" alt="" class="supporting-box-img">
+                        <h3 class="h3-title my-4">The Orphan Lifeline: Provide Provide Provide</h3>
+                        <div class="d-flex justify-content-between align-items-center supporting-box-info">
+                            <div>
+                                <h6 class="mb-0">Goals</h6>
+                                <span>$30,000</span>
+                            </div>
+                            <div></div>
+                            <div>
+                                <h6 class="mb-0">Raises</h6>
+                                <span>$30,000</span>
+                            </div>
+                            <div></div>
+                            <div>
+                                <h6 class="mb-0">To Go</h6>
+                                <span>$0,000</span>
+                            </div>
+                        </div>
+                        <a href="#" class="btn d-flex justify-content-center align-items-center mt-3">Donate Now <img
+                                src="./src/icons/btn-arrow.svg" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="supporting-section-box">
+                        <img src="./src/images/supporting-img.png" alt="" class="supporting-box-img">
+                        <h3 class="h3-title my-4">The Orphan Lifeline: Provide Provide Provide</h3>
+                        <div class="d-flex justify-content-between align-items-center supporting-box-info">
+                            <div>
+                                <h6 class="mb-0">Goals</h6>
+                                <span>$30,000</span>
+                            </div>
+                            <div></div>
+                            <div>
+                                <h6 class="mb-0">Raises</h6>
+                                <span>$30,000</span>
+                            </div>
+                            <div></div>
+                            <div>
+                                <h6 class="mb-0">To Go</h6>
+                                <span>$0,000</span>
+                            </div>
+                        </div>
+                        <a href="#" class="btn d-flex justify-content-center align-items-center mt-3">Donate Now <img
+                                src="./src/icons/btn-arrow.svg" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="supporting-section-box">
+                        <img src="./src/images/supporting-img.png" alt="" class="supporting-box-img">
+                        <h3 class="h3-title my-4">The Orphan Lifeline: Provide Provide Provide</h3>
+                        <div class="d-flex justify-content-between align-items-center supporting-box-info">
+                            <div>
+                                <h6 class="mb-0">Goals</h6>
+                                <span>$30,000</span>
+                            </div>
+                            <div></div>
+                            <div>
+                                <h6 class="mb-0">Raises</h6>
+                                <span>$30,000</span>
+                            </div>
+                            <div></div>
+                            <div>
+                                <h6 class="mb-0">To Go</h6>
+                                <span>$0,000</span>
+                            </div>
+                        </div>
+                        <a href="#" class="btn d-flex justify-content-center align-items-center mt-3">Donate Now <img
+                                src="./src/icons/btn-arrow.svg" alt=""></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="core-values-section">
+        <div class="container">
+            <div class="row justify-content-between">
+                <div class="col-lg-6">
+                    <h5 class="section-badge">OUR CORE VALUES</h5>
+                    <h2 class="h2-title">At Yafa Relief, Values Are <span>Our Compass</span></h2>
+                    <p class="global-text core-values-section-description">
+                        Guided by integrity and compassion, we serve communities in need. Every action reflects our
+                        commitment to hope, dignity, and support
+                    </p>
+                    <div class="d-flex align-items-center gap-3 flex-wrap core-values-section-option my-4">
+                        <span class="d-flex align-items-center gap-3"><img src="./src/icons/check-mark.svg"
+                                alt="">Humanity</span>
+                        <span class="d-flex align-items-center gap-3"><img src="./src/icons/check-mark.svg"
+                                alt="">Neutrality</span>
+                        <span class="d-flex align-items-center gap-3"><img src="./src/icons/check-mark.svg"
+                                alt="">Sustainability</span>
+                        <span class="d-flex align-items-center gap-3"><img src="./src/icons/check-mark.svg"
+                                alt="">Integrity</span>
+                        <span class="d-flex align-items-center gap-3"><img src="./src/icons/check-mark.svg"
+                                alt="">Partnership</span>
+                        <span class="d-flex align-items-center gap-3"><img src="./src/icons/check-mark.svg"
+                                alt="">Solidarity</span>
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-4">
+                            <div class="core-values-box">
+                                <h3>662+</h3>
+                                <span>Children Educated</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 mt-lg-0 mt-4">
+                            <div class="core-values-box">
+                                <h3>276k+</h3>
+                                <span>liters of water</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 mt-lg-0 mt-4">
+                            <div class="core-values-box">
+                                <h3>33k+</h3>
+                                <span>Meals delivered</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-1 d-lg-flex d-none flex-column justify-content-center">
+                    <img src="./src/images/pink-sun.png" alt="" class="core-values-sun">
+                </div>
+                <div class="col-lg-5 mt-lg-0 mt-5">
+                    <img src="./src/images/core-values.png" alt="" class="core-values-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="program-section">
+        <div class="container">
+            <h5 class="section-badge text-center">OUR PROGRAMS</h5>
+            <h2 class="h2-title text-center text-capitalize">Providing hope where it’s <span>needed most</span></h2>
+            <p class="global-text text-center program-section-description mt-3">
+                Together, we support vulnerable communities with care and compassion. Delivering meaningful action that
+                creates lasting impact for generations.
+            </p>
+            <div class="row mt-5 program-boxes">
+                <div class="col-md-6">
+                    <div class="program-box">
+                        <div class="program-box-inner">
+                            <h3 class="h3-title">Community Food Drive</h3>
+                            <div class="d-lg-flex justify-content-between align-items-center">
+                                <p class="global-text text-white">
+                                    An evening of fine dining and fundraising to support our education initiatives.
+                                </p>
+                                <a href="#" class="btn d-flex align-items-center">Donate Now <img
+                                        src="./src/icons/btn-arrow.svg" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="program-box">
+                        <div class="program-box-inner">
+                            <h3 class="h3-title">Community Food Drive</h3>
+                            <div class="d-lg-flex  justify-content-between align-items-center">
+                                <p class="global-text text-white">
+                                    An evening of fine dining and fundraising to support our education initiatives.
+                                </p>
+                                <a href="#" class="btn d-flex align-items-center">Donate Now <img
+                                        src="./src/icons/btn-arrow.svg" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="program-box">
+                        <div class="program-box-inner">
+                            <h3 class="h3-title">Community Food Drive</h3>
+                            <div class="d-lg-flex  justify-content-between align-items-center">
+                                <p class="global-text text-white">
+                                    An evening of fine dining and fundraising to support our education initiatives.
+                                </p>
+                                <a href="#" class="btn d-flex align-items-center">Donate Now <img
+                                        src="./src/icons/btn-arrow.svg" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="program-box">
+                        <div class="program-box-inner">
+                            <h3 class="h3-title">Community Food Drive</h3>
+                            <div class="d-lg-flex  justify-content-between align-items-center">
+                                <p class="global-text text-white">
+                                    An evening of fine dining and fundraising to support our education initiatives.
+                                </p>
+                                <a href="#" class="btn d-flex align-items-center">Donate Now <img
+                                        src="./src/icons/btn-arrow.svg" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stories-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h5 class="section-badge text-uppercase">STORIES Highlights</h5>
+                    <h2 class="h2-title text-capitalize">Stories of impact <span>and hope</span></h2>
+                </div>
+                <div class="col-lg-4">
+                    <p class="global-text">
+                        Stay updated with our latest initiatives, humanitarian stories, and ongoing efforts from the
+                        field. Discover how your support is making a real difference in the lives of those who need it
+                        most.
+                    </p>
+                </div>
+            </div>
+            <div class="stories-slider mt-5">
+                <div class="stories-track">
+                    <div class="stories-box">
+                        <img src="./src/images/stories-box.jpg" alt="" class="stories-img">
+                        <div class="d-flex align-items-center gap-3 mt-3">
+                            <div class="d-flex align-items-center gap-2 stories-author"><img
+                                    src="./src/icons/stories-user.svg" alt="">Burak Deniz</div>
+                            <div class="d-flex align-items-center gap-2 stories-author"><img
+                                    src="./src/icons/calendar.svg" alt="">20 Jan, 2026</div>
+                        </div>
+                        <h3 class="h3-title mt-3">Empowering Refugee Communities</h3>
+                        <p class="global-text">
+                            Discover how our programs are helping children and families regain hope and stability...
+                        </p>
+                        <a href="#" class="btn d-flex justify-content-center align-items-center mt-3">Read More <img
+                                src="./src/icons/btn-arrow.svg" alt=""></a>
+                    </div>
+                    <div class="stories-box">
+                        <img src="./src/images/stories-box.jpg" alt="" class="stories-img">
+                        <div class="d-flex align-items-center gap-3 mt-3">
+                            <div class="d-flex align-items-center gap-2 stories-author"><img
+                                    src="./src/icons/stories-user.svg" alt="">Burak Deniz</div>
+                            <div class="d-flex align-items-center gap-2 stories-author"><img
+                                    src="./src/icons/calendar.svg" alt="">20 Jan, 2026</div>
+                        </div>
+                        <h3 class="h3-title mt-3">Empowering Refugee Communities</h3>
+                        <p class="global-text">
+                            Discover how our programs are helping children and families regain hope and stability...
+                        </p>
+                        <a href="#" class="btn d-flex justify-content-center align-items-center mt-3">Read More <img
+                                src="./src/icons/btn-arrow.svg" alt=""></a>
+                    </div>
+                    <div class="stories-box">
+                        <img src="./src/images/stories-box.jpg" alt="" class="stories-img">
+                        <div class="d-flex align-items-center gap-3 mt-3">
+                            <div class="d-flex align-items-center gap-2 stories-author"><img
+                                    src="./src/icons/stories-user.svg" alt="">Burak Deniz</div>
+                            <div class="d-flex align-items-center gap-2 stories-author"><img
+                                    src="./src/icons/calendar.svg" alt="">20 Jan, 2026</div>
+                        </div>
+                        <h3 class="h3-title mt-3">Empowering Refugee Communities</h3>
+                        <p class="global-text">
+                            Discover how our programs are helping children and families regain hope and stability...
+                        </p>
+                        <a href="#" class="btn d-flex justify-content-center align-items-center mt-3">Read More <img
+                                src="./src/icons/btn-arrow.svg" alt=""></a>
+                    </div>
+                    <div class="stories-box">
+                        <img src="./src/images/stories-box.jpg" alt="" class="stories-img">
+                        <div class="d-flex align-items-center gap-3 mt-3">
+                            <div class="d-flex align-items-center gap-2 stories-author"><img
+                                    src="./src/icons/stories-user.svg" alt="">Burak Deniz</div>
+                            <div class="d-flex align-items-center gap-2 stories-author"><img
+                                    src="./src/icons/calendar.svg" alt="">20 Jan, 2026</div>
+                        </div>
+                        <h3 class="h3-title mt-3">Empowering Refugee Communities</h3>
+                        <p class="global-text">
+                            Discover how our programs are helping children and families regain hope and stability...
+                        </p>
+                        <a href="#" class="btn d-flex justify-content-center align-items-center mt-3">Read More <img
+                                src="./src/icons/btn-arrow.svg" alt=""></a>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center align-items-center gap-3 mt-5">
+                <button class="stories-pervious-btn">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M20.3947 1.56836L22.591 3.92157L10.9818 15.6876L22.591 27.4537L20.3947 29.8069L6.27539 15.6876L20.3947 1.56836Z"
+                            fill="#020D19" />
+                    </svg>
+                </button>
+                <button class="stories-next-btn">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M10.9815 1.56836L8.78516 3.92157L20.3943 15.6876L8.78516 27.4537L10.9815 29.8069L25.1008 15.6876L10.9815 1.56836Z"
+                            fill="#020D19" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="latest-news-section ">
+        <div class="container position-relative">
+            <h5 class="section-badge text-center">OUR LATEST NEWS</h5>
+            <h2 class="h2-title text-center">Latest News <span>And Updates</span></h2>
+            <p class="global-text text-center latest-news-section-desciption">
+                Explore inspiring stories and updates about our initiatives, successes, and the lives we've touched.
+                See how your support is creating real, lasting change in communities worldwide.
+            </p>
+            <div class="latest-news-boxes mt-5">
+                <div class="latest-news-box d-flex align-items-center">
+                    <div class="latest-date d-flex flex-column justify-content-center text-center">
+                        <h3>19 January</h3>
+                        <span>2026</span>
+                    </div>
+                    <div class="latest-news-detail d-flex justify-content-between align-items-center">
+                        <div class="latest-news-img"><img src="./src/images/latest-news.png" alt=""></div>
+                        <div class="latest-news-content">
+                            <h5 class="section-badge">Latest News</h5>
+                            <h3 class="h3-title">Emergency Response Update</h3>
+                            <p class="global-text">
+                                Our teams are actively delivering urgent food, shelter, and medical aid to affected
+                                communities. See the latest progress from the field.
+                            </p>
+                        </div>
+                        <div class="latest-news-btn">
+                            <a href="#">
+                                <svg width="56" height="56" viewBox="0 0 56 56" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="56" height="56" rx="28" fill="#43A047" />
+                                    <path
+                                        d="M17.8182 35.8826C17.1832 36.5175 17.1832 37.5469 17.8182 38.1818C18.4531 38.8168 19.4825 38.8168 20.1174 38.1818L18.9678 37.0322L17.8182 35.8826ZM38.6581 18.9677C38.6581 18.0698 37.9302 17.3419 37.0323 17.3419L22.4 17.3419C21.5021 17.3419 20.7742 18.0698 20.7742 18.9677C20.7742 19.8656 21.5021 20.5935 22.4 20.5935L35.4065 20.5935L35.4065 33.6C35.4065 34.4979 36.1344 35.2258 37.0323 35.2258C37.9302 35.2258 38.6581 34.4979 38.6581 33.6L38.6581 18.9677ZM18.9678 37.0322L20.1174 38.1818L38.1819 20.1173L37.0323 18.9677L35.8827 17.8181L17.8182 35.8826L18.9678 37.0322Z"
+                                        fill="white" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="latest-news-box d-flex align-items-center">
+                    <div class="latest-date d-flex flex-column justify-content-center text-center">
+                        <h3>19 January</h3>
+                        <span>2026</span>
+                    </div>
+                    <div class="latest-news-detail d-flex justify-content-between align-items-center">
+                        <div class="latest-news-img"><img src="./src/images/latest-news.png" alt=""></div>
+                        <div class="latest-news-content">
+                            <h5 class="section-badge">Latest News</h5>
+                            <h3 class="h3-title">Emergency Response Update</h3>
+                            <p class="global-text">
+                                Our teams are actively delivering urgent food, shelter, and medical aid to affected
+                                communities. See the latest progress from the field.
+                            </p>
+                        </div>
+                        <div class="latest-news-btn">
+                            <a href="#">
+                                <svg width="56" height="56" viewBox="0 0 56 56" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="56" height="56" rx="28" fill="#43A047" />
+                                    <path
+                                        d="M17.8182 35.8826C17.1832 36.5175 17.1832 37.5469 17.8182 38.1818C18.4531 38.8168 19.4825 38.8168 20.1174 38.1818L18.9678 37.0322L17.8182 35.8826ZM38.6581 18.9677C38.6581 18.0698 37.9302 17.3419 37.0323 17.3419L22.4 17.3419C21.5021 17.3419 20.7742 18.0698 20.7742 18.9677C20.7742 19.8656 21.5021 20.5935 22.4 20.5935L35.4065 20.5935L35.4065 33.6C35.4065 34.4979 36.1344 35.2258 37.0323 35.2258C37.9302 35.2258 38.6581 34.4979 38.6581 33.6L38.6581 18.9677ZM18.9678 37.0322L20.1174 38.1818L38.1819 20.1173L37.0323 18.9677L35.8827 17.8181L17.8182 35.8826L18.9678 37.0322Z"
+                                        fill="white" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="latest-news-box d-flex align-items-center">
+                    <div class="latest-date d-flex flex-column justify-content-center text-center">
+                        <h3>19 January</h3>
+                        <span>2026</span>
+                    </div>
+                    <div class="latest-news-detail d-flex justify-content-between align-items-center">
+                        <div class="latest-news-img"><img src="./src/images/latest-news.png" alt=""></div>
+                        <div class="latest-news-content">
+                            <h5 class="section-badge">Latest News</h5>
+                            <h3 class="h3-title">Emergency Response Update</h3>
+                            <p class="global-text">
+                                Our teams are actively delivering urgent food, shelter, and medical aid to affected
+                                communities. See the latest progress from the field.
+                            </p>
+                        </div>
+                        <div class="latest-news-btn">
+                            <a href="#">
+                                <svg width="56" height="56" viewBox="0 0 56 56" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="56" height="56" rx="28" fill="#43A047" />
+                                    <path
+                                        d="M17.8182 35.8826C17.1832 36.5175 17.1832 37.5469 17.8182 38.1818C18.4531 38.8168 19.4825 38.8168 20.1174 38.1818L18.9678 37.0322L17.8182 35.8826ZM38.6581 18.9677C38.6581 18.0698 37.9302 17.3419 37.0323 17.3419L22.4 17.3419C21.5021 17.3419 20.7742 18.0698 20.7742 18.9677C20.7742 19.8656 21.5021 20.5935 22.4 20.5935L35.4065 20.5935L35.4065 33.6C35.4065 34.4979 36.1344 35.2258 37.0323 35.2258C37.9302 35.2258 38.6581 34.4979 38.6581 33.6L38.6581 18.9677ZM18.9678 37.0322L20.1174 38.1818L38.1819 20.1173L37.0323 18.9677L35.8827 17.8181L17.8182 35.8826L18.9678 37.0322Z"
+                                        fill="white" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <img src="./src/images/pink-sun.png" alt="" class="latest-news-sun">
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row main-footer">
+                <div class="col-lg-3 col-12">
+                    <img src="./src/images/footer-logo.png" alt="" class="footer-logo">
+                    <p class="global-text text-white footer-description my-3">Providing emergency relief, healthcare,
+                        and hope to communities in crisis.</p>
+                    <div class="d-flex align-items-center gap-2 mt-5">
+                        <a href="#"><img src="./src/icons/facebook.svg" alt=""></a>
+                        <a href="#"><img src="./src/icons/youtube.svg" alt=""></a>
+                        <a href="#"><img src="./src/icons/twitter.svg" alt=""></a>
+                        <a href="#"><img src="./src/icons/instagram.svg" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 mt-lg-0 mt-md-5 mt-4 footer-border-col-1">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="mt-4 footer-list">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Work</a></li>
+                        <li><a href="#">Latest News</a></li>
+                        <li><a href="#">Our Blogs</a></li>
+                        <li><a href="#">Get Involved</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-5 mt-lg-0 mt-md-5 mt-4 footer-border-col-2">
+                    <h4 class="footer-heading">What We Do</h4>
+                    <ul class="mt-4 footer-list">
+                        <li><a href="#">Emergency Relief</a></li>
+                        <li><a href="#">Refugee Support</a></li>
+                        <li><a href="#">Healthcare Programs</a></li>
+                        <li><a href="#">Education & Child Welfare</a></li>
+                        <li><a href="#">Food & Shelter Assistance</a></li>
+                        <li><a href="#">Community Development</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4 mt-lg-0 mt-md-5 mt-4 footer-border-col-3">
+                    <h4 class="footer-heading">Newsletter</h4>
+                    <p class="mb-0 mt-4 news-letter-desc">Subscribe today and get latest news & upcoming events.</p>
+                    <div class="position-relative mt-3">
+                        <input type="email" placeholder="Email Address" class="news-letter-field">
+                        <button class="newsletter-btn"><img src="./src/icons/newsletter-btn.svg" alt=""></button>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center mt-5 footer-bottom">
+                <p class="footer-copy-right mb-0">© Donit is Proudly Owned by <a href="#">HiboTheme</a></p>
+                <ul class="footer-policy d-flex justify-content-end align-items-center gap-3">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Services</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <script src="./src/js/header.js"></script>
+    <script src="./src/js/stories-slider.js"></script>
+</body>
+
+</html>
