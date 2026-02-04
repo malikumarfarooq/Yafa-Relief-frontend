@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="./src/css/our-program.css">
+
+    <title>Our Program - Yafa Relief</title>
+</head>
+
+<body>
+    <header>
+        <div class="top-header-bar">
+            <div class="container d-flex justify-content-between align-items-center">
+                <div class="top-header-contact d-flex align-items-center gap-3">
+                    <a href="mailto:Info@yafarelief.org"><img src="./src/icons/mage_email.svg"
+                            alt="">Info@yafarelief.org</a>
+                    <a href="tel:+1 (888) 222-0160" class="ms-3"><img src="./src/icons/solar_phone-linear.svg" alt="">+1
+                        (888) 222-0160</a>
+                </div>
+                <div class="d-flex justify-content-end align-items-center gap-3 top-header-icons">
+                    <a href="#"><img src="./src/icons/top-facebook.svg" alt=""></a>
+                    <a href="#"><img src="./src/icons/youtube-filled.svg" alt=""></a>
+                    <a href="#"><img src="./src/icons/top-twitter.svg" alt=""></a>
+                    <a href="#"><img src="./src/icons/instagram-fill.svg" alt=""></a>
+                </div>
+            </div>
+        </div>
+        <div class="main-header">
+            <div class="container d-flex justify-content-between align-items-center">
+                <div class="header-logo">
+                    <img src="./src/images/header-logo.png" alt="" class="main-header-logo">
+                    <button type="button" class="mobile-menu-trigger" id="mobileMenuTrigger" aria-label="Open menu"
+                        aria-expanded="false">
+                        <img src="./src/images/menubar.png" alt="">
+                    </button>
+                </div>
+                <div class="header-menu">
+                    <ul class="p-0 m-0">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our News</a></li>
+                        <li><a href="#">Blogs</a></li>
+                        <li><a href="#">Our Programs</a></li>
+                        <li><a href="#">Our Policies</a></li>
+                        <li><a href="#">Donate</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                    <img src="./src/images/header-logo.png" alt="" class="mobile-header-logo">
+                </div>
+                <div class="header-btns d-flex justify-content-end align-items-center gap-3">
+                    <div class="language-dropdown">
+                        <button class="language-dropdown-toggle" type="button" aria-expanded="false"
+                            aria-haspopup="true" id="languageDropdownToggle">
+                            <img src="./src/icons/english-flag.svg" alt="" class="language-flag-icon">
+                            <span class="language-code">EN</span>
+                            <svg class="language-caret" width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <ul class="language-dropdown-menu" id="languageDropdownMenu">
+                            <li><a href="#" data-lang="en" class="active">English</a></li>
+                            <li><a href="#" data-lang="ar">العربية</a></li>
+                            <li><a href="#" data-lang="ur">اردو</a></li>
+                        </ul>
+                    </div>
+                    <button class="header-cart-btn position-relative"><img src="./src/images/cart.png" alt="">
+                        <span>0</span></button>
+                    <button class="donate d-flex align-items-center justify-content-center gap-2">Donate <img
+                            src="./src/icons/header-arrow.svg" alt=""></button>
+                </div>
+            </div>
+        </div>
+        <div class="mobile-menu-overlay" id="mobileMenuOverlay" aria-hidden="true"></div>
+        <div class="mobile-menu-panel" id="mobileMenuPanel" aria-hidden="true">
+            <div class="mobile-menu-panel-inner">
+                <div>
+                    <img src="./src/images/header-logo.png" alt="" class="menu-logo">
+                    <button type="button" class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 7L7 21M7 7L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+                <nav class="mobile-menu-nav">
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our News</a></li>
+                        <li><a href="#">Blogs</a></li>
+                        <li><a href="#">Our Programs</a></li>
+                        <li><a href="#">Our Policies</a></li>
+                        <li><a href="#">Donate</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="global-hero-section our-program-hero-sec d-flex justify-content-center flex-column">
+        <div class="container">
+            <img src="./src/icons/global-hero-heart.svg" alt="">
+            <h1>Our <span>Programs</span></h1>
+            <p class="global-text text-white">
+                Together, we deliver life-changing support to vulnerable communities through focused humanitarian
+                programs.
+            </p>
+        </div>
+    </section>
+
+    <section class="our-program-cards-section">
+        <div class="container">
+            <div class="row program-cards">
+                <div class="col-md-6">
+                    <div class="our-program-card">
+                        <img src="./src/images/our-program.png" alt="" class="our-program-card-img">
+                        <h3 class="my-4">Protecting Children, Shaping Brighter Futures</h3>
+                        <p class="global-text">
+                            We work to protect vulnerable children by providing education, nutrition, healthcare, and
+                            safe environments so they can grow, learn, and thrive with dignity and hope.
+                        </p>
+                        <div class="d-flex justify-content-center align-items-center gap-3 mt-4 our-program-btns">
+                            <a href="#" class="btn d-flex justify-content-center align-items-center gap-2 view-program-btn">View Program
+                                <img src="./src/icons/btn-arrow.svg" alt=""></a>
+                                <a href="#" class="btn d-flex justify-content-center align-items-center gap-2">Donate
+                                    Now <img src="./src/icons/btn-arrow.svg" alt=""></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="our-program-card">
+                        <img src="./src/images/our-program.png" alt="" class="our-program-card-img">
+                        <h3 class="my-4">Protecting Children, Shaping Brighter Futures</h3>
+                        <p class="global-text">
+                            We work to protect vulnerable children by providing education, nutrition, healthcare, and
+                            safe environments so they can grow, learn, and thrive with dignity and hope.
+                        </p>
+                        <div class="d-flex justify-content-center align-items-center gap-3 mt-4 our-program-btns">
+                            <a href="#" class="btn d-flex justify-content-center align-items-center gap-2 view-program-btn">View Program
+                                <img src="./src/icons/btn-arrow.svg" alt=""></a>
+                                <a href="#" class="btn d-flex justify-content-center align-items-center gap-2">Donate
+                                    Now <img src="./src/icons/btn-arrow.svg" alt=""></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center align-items-center mt-5">
+                <button class="btn d-flex justify-content-center align-items-center gap-2 show-more-btn">Show More <img src="./src/icons/show-more-arrow.svg" alt=""></button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row main-footer">
+                <div class="col-lg-3 col-12">
+                    <img src="./src/images/footer-logo.png" alt="" class="footer-logo">
+                    <p class="global-text text-white footer-description my-3">Providing emergency relief, healthcare,
+                        and hope to communities in crisis.</p>
+                    <div class="d-flex align-items-center gap-2 mt-5">
+                        <a href="#"><img src="./src/icons/facebook.svg" alt=""></a>
+                        <a href="#"><img src="./src/icons/youtube.svg" alt=""></a>
+                        <a href="#"><img src="./src/icons/twitter.svg" alt=""></a>
+                        <a href="#"><img src="./src/icons/instagram.svg" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 mt-lg-0 mt-md-5 mt-4 footer-border-col-1">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="mt-4 footer-list">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Work</a></li>
+                        <li><a href="#">Latest News</a></li>
+                        <li><a href="#">Our Blogs</a></li>
+                        <li><a href="#">Get Involved</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-5 mt-lg-0 mt-md-5 mt-4 footer-border-col-2">
+                    <h4 class="footer-heading">What We Do</h4>
+                    <ul class="mt-4 footer-list">
+                        <li><a href="#">Emergency Relief</a></li>
+                        <li><a href="#">Refugee Support</a></li>
+                        <li><a href="#">Healthcare Programs</a></li>
+                        <li><a href="#">Education & Child Welfare</a></li>
+                        <li><a href="#">Food & Shelter Assistance</a></li>
+                        <li><a href="#">Community Development</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4 mt-lg-0 mt-md-5 mt-4 footer-border-col-3">
+                    <h4 class="footer-heading">Newsletter</h4>
+                    <p class="mb-0 mt-4 news-letter-desc">Subscribe today and get latest news & upcoming events.</p>
+                    <div class="position-relative mt-3">
+                        <input type="email" placeholder="Email Address" class="news-letter-field">
+                        <button class="newsletter-btn"><img src="./src/icons/newsletter-btn.svg" alt=""></button>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center mt-5 footer-bottom">
+                <p class="footer-copy-right mb-0">© Donit is Proudly Owned by <a href="#">HiboTheme</a></p>
+                <ul class="footer-policy d-flex justify-content-end align-items-center gap-3">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Services</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <script src="./src/js/header.js"></script>
+
+</body>
+
+</html>

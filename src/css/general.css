@@ -368,6 +368,104 @@ footer {
     padding-right: 15px;
 }
 
+/* Global Hero Section */
+.global-hero-section {
+    height: 522px;
+    width: 100%;
+    background-image: url('../images/donation-hero.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+}
+
+.global-hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(270deg, rgba(2, 13, 25, 0) 0%, rgba(2, 13, 25, 0.8) 100%);
+}
+
+.global-hero-section .container {
+    position: relative;
+    z-index: 1;
+}
+
+.global-hero-section h1 {
+    font-size: 82px;
+    line-height: 90px;
+    font-weight: var(--font-weight-semibold);
+    font-family: var(--font-heading);
+    color: var(--color-text-white);
+}
+
+.global-hero-section h1 span {
+    color: var(--color-primary);
+}
+
+/* Supporting Boxes */
+.supporting-boxes {
+    gap: 30px 0px;
+}
+
+.supporting-section-box {
+    border: 1px solid var(--color-primary);
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.supporting-section-box .supporting-box-img {
+    width: 100%;
+    height: 278px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.supporting-section-box h3 {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.supporting-section-box a {
+    width: 100%;
+}
+
+.supporting-section-box a:hover {
+    color: var(--color-text-white);
+}
+
+.supporting-box-info {
+    border: 1px dashed var(--color-secondary);
+    padding: 8px 14px;
+    border-radius: 14px;
+    background-color: var(--color-bg-secondary);
+}
+
+.supporting-box-info div:nth-child(2),
+.supporting-box-info div:nth-child(4) {
+    width: 1px;
+    height: 35px;
+    background-color: var(--color-primary);
+}
+
+.supporting-box-info h6 {
+    font-size: 17px;
+    line-height: 28px;
+    font-weight: var(--font-weight-regular);
+    color: var(--color-text-secondary);
+}
+
+.supporting-box-info span {
+    font-size: 21px;
+    line-height: 28px;
+    font-weight: var(--font-weight-medium);
+    color: var(--color-secondary);
+}
+
 @media only screen and (max-width: 1366px) {
     .header-menu ul {
         gap: 10px;
@@ -538,6 +636,10 @@ footer {
     body.mobile-menu-open {
         overflow: hidden;
     }
+
+    .global-hero-section p {
+        width: 100% !important;
+    }
 }
 
 @media only screen and (max-width: 480px) {
@@ -546,7 +648,7 @@ footer {
         line-height: 52px;
     }
 
-    .global-text{
+    .global-text {
         font-size: 18px;
     }
 
@@ -585,5 +687,10 @@ footer {
     .top-header-icons {
         justify-content: center !important;
         width: 100%;
+    }
+
+    .global-hero-section h1 {
+        font-size: 45px;
+        line-height: 55px;
     }
 }

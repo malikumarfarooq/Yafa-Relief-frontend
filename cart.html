@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="./src/css/cart.css">
+
+    <title>Cart - Yafa Relief</title>
+</head>
+
+<body>
+    <section class="cart-section my-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7">
+                    <h5 class="section-badge">DONATION DETAILS</h5>
+                    <h2 class="h2-title">Donation <span>Summary</span></h2>
+                    <p class="global-text mt-3">
+                        Review your selected donations below. You can adjust quantities or remove items before
+                        proceeding to checkout.
+                    </p>
+                    <div class="d-flex flex-column gap-3 mt-5">
+                        <div class="cart-items d-flex justify-content-between align-items-center">
+                            <div class="cart-detail">
+                                <h3 class="h3-title">Emergency Food Relief – Gaza</h3>
+                                <p class="global-text">
+                                    Provide food to hungry, displaced families.
+                                </p>
+                            </div>
+                            <div
+                                class="cart-qty-delete d-flex justify-content-end align-items-center gap-3 mt-md-0 mt-4">
+                                <div class="position-relative">
+                                    <button class="cart-minus cart-qty-btn"><img src="./src/icons/minus-btn.svg"
+                                            alt=""></button>
+                                    <span class="cart-dollor-sign">$</span>
+                                    <input type="number" min="1" value="800" class="cart-qty-field">
+                                    <button class="cart-plus cart-qty-btn"><img src="./src/icons/plus-btn.svg"
+                                            alt=""></button>
+                                </div>
+                                <button class="cart-delete-btn"><img src="./src/icons/cart-delete.svg" alt=""></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 mt-lg-0 mt-5">
+                    <div class="cart-detail-form">
+                        <h3 class="d-flex align-items-center gap-3"><img src="./src/images/cart-detail.png" alt="">Enter
+                            Your Details</h3>
+                        <p>
+                            Please share your details so we can process your donation and keep you updated.
+                        </p>
+                        <form action="" class="mt-4">
+                            <div class="cart-field position-relative">
+                                <img src="./src/icons/cart-user.svg" alt="">
+                                <input type="text" placeholder="First Name">
+                            </div>
+                            <div class="cart-field position-relative mt-4">
+                                <img src="./src/icons/cart-user.svg" alt="">
+                                <input type="text" placeholder="Last Name">
+                            </div>
+                            <div class="cart-field position-relative mt-4">
+                                <img src="./src/icons/cart-email.svg" alt="">
+                                <input type="email" placeholder="Email Address">
+                            </div>
+                        </form>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <div class="cart-total">
+                            <span>Total Amount</span>
+                            <h6 class="mb-0 mt-2">7,691usd/month</h6>
+                        </div>
+                        <button type="button"
+                            class="cart-main-btn btn d-flex justify-content-center align-items-center gap-2"
+                            id="cartContinueBtn">Continue <img src="./src/icons/cart-btn-arrow.svg" alt=""></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="donation-success-overlay" id="donationSuccessOverlay" aria-hidden="true">
+        <div class="donation-success-modal" id="donationSuccessModal" role="dialog"
+            aria-labelledby="donationSuccessTitle" aria-modal="true">
+            <button type="button" class="donation-success-close" id="donationSuccessClose" aria-label="Close">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+            <div class="donation-success-illustration">
+                <img src="./src/images/cart-popup-img.png" alt="">
+            </div>
+            <h3 class="donation-success-title">Donation Successful!<br /> Thank You for Generosity.</h3>
+            <p class="donation-success-text">
+                Your donation has been completed successfully. Your kindness is helping provide care, protection, & hope
+                to mothers & children in need.
+            </p>
+            <div class="donation-success-actions">
+                <a href="#" class="donation-success-btn donation-success-btn-outline">View Receipt</a>
+                <a href="./home.html" class="donation-success-btn donation-success-btn-primary">Back to Home</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <script src="./src/js/cart-popup.js"></script>
+
+</body>
+
+</html>
