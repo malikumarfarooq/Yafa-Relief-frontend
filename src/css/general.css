@@ -693,4 +693,9 @@ footer {
         font-size: 45px;
         line-height: 55px;
     }
+
+    .container{
+        padding-left: 20px;
+        padding-right: 20px;
+    }
 }

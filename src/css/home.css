@@ -170,7 +170,7 @@
     position: relative;
     height: 380px;
     border-radius: 20px;
-    background: url('../images/program.png') center/cover no-repeat;
+    background: url('../images/program.webp') center/cover no-repeat;
     overflow: hidden;
     padding: 20px;
     display: flex;
@@ -278,6 +278,16 @@
 
 .latest-news-box:hover .latest-news-btn a svg rect {
     fill: var(--color-secondary);
+}
+
+.latest-news-box:first-child:hover{
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+
+.latest-news-box:last-child:hover{
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
 }
 
 .latest-news-sun {
