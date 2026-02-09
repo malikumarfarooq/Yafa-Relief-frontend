@@ -555,6 +555,350 @@
     fill: #020D19;
 }
 
+/* Home reminder popup */
+.reminder-popup-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+    z-index: 1200;
+    padding: 16px;
+}
+
+.reminder-popup-backdrop.is-open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.reminder-popup {
+    position: relative;
+    background: #F3F5F9;
+    border-radius: 32px;
+    max-width: 880px;
+    max-height: 90vh;
+    width: 100%;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+.reminder-popup-inner {
+    display: flex;
+    flex-wrap: wrap;
+    height: 100%;
+}
+
+.reminder-popup-left,
+.reminder-popup-right {
+    flex: 1 1 50%;
+    max-height: 100%;
+}
+
+.reminder-popup-card {
+    background: #ffffff;
+    border-radius: 24px;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.reminder-popup-logo {
+    width: 124px;
+}
+
+.reminder-popup-img {
+    width: 100%;
+    height: 150px;
+    border-radius: 20px;
+    object-fit: cover;
+    margin-top: 20px;
+}
+
+.reminder-popup-card-body {
+    padding: 18px 0px 20px;
+    height: 300px;
+    min-height: 300px;
+    overflow: auto;
+    padding: 10px 0px 0px 0px;
+}
+
+.reminder-popup-card-body::-webkit-scrollbar {
+    width: 8px;
+}
+
+.reminder-popup-card-body::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.reminder-popup-card-body::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 10px;
+}
+
+.reminder-popup-card-body::-webkit-scrollbar-thumb:hover {
+    background: #888;
+}
+
+.reminder-popup-heading {
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: var(--font-weight-semibold);
+    font-family: var(--font-body);
+    color: var(--color-secondary);
+    margin-bottom: 10px;
+}
+
+.reminder-popup-heading span {
+    color: var(--color-primary);
+}
+
+.reminder-popup-text {
+    font-size: 16px;
+    line-height: 26px;
+    color: var(--color-text-secondary);
+    font-weight: var(--font-weight-regular);
+    font-family: var(--font-body);
+    color: var(--color-secondary);
+    margin-bottom: 0;
+}
+
+.reminder-popup-right {
+    background: var(--color-primary);
+    padding: 32px 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    overflow-y: auto;
+    color: var(--color-text-white);
+}
+
+.subscribe-form {
+    width: 100%;
+}
+
+.Subscribe-sub-title {
+    font-size: 22px;
+    font-weight: var(--font-weight-semibold);
+    line-height: 28px;
+    font-family: var(--font-body);
+    color: var(--color-text-white);
+}
+
+.subscribe-bell {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.subscribe-bell img {
+    filter: sepia(1);
+}
+
+.subscribe-form p {
+    font-size: 18px;
+    line-height: 26px;
+    font-weight: var(--font-weight-regular);
+    font-family: var(--font-body);
+    color: var(--color-text-white);
+    text-align: center;
+    width: 80%;
+    margin: 15px auto 0px;
+}
+
+.subscribe-fields input {
+    width: 100%;
+    height: 46px;
+    border-radius: 12px;
+    border: none;
+    font-size: 16px;
+    line-height: 26px;
+    font-weight: var(--font-weight-medium);
+    font-family: var(--font-body);
+    color: var(--color-secondary);
+    padding: 0px 20px 0px 50px;
+}
+
+.subscribe-fields input:focus-visible {
+    outline: none;
+}
+
+.subscribe-fields input::placeholder {
+    color: var(--color-secondary);
+}
+
+.subscribe-fields img {
+    position: absolute;
+    top: 13px;
+    left: 15px;
+}
+
+.subscribe-btns {
+    width: 100%;
+}
+
+.subscribe-btns button {
+    width: 100%;
+}
+
+.subscribe-btns button:hover {
+    color: var(--color-text-white);
+}
+
+.no-thank-btn {
+    border: 1px solid var(--color-text-white) !important;
+    background-color: transparent !important;
+}
+
+/* Donation popup (header Donate button) */
+.donation-popup-right {
+    align-items: stretch;
+    justify-content: flex-start;
+    overflow-y: auto;
+}
+
+.donation-popup-header {
+    color: var(--color-text-white);
+}
+
+.donation-popup-title {
+    font-size: 22px;
+    line-height: 28px;
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-white);
+}
+
+.donation-toggle {
+    display: inline-flex;
+    padding: 4px;
+    border-radius: 999px;
+    border: 1px solid var(--color-text-white);
+}
+
+.donation-toggle-btn {
+    border: none;
+    background: transparent;
+    color: var(--color-text-white);
+    font-size: 13px;
+    font-weight: var(--font-weight-medium);
+    font-family: var(--font-body);
+    padding: 6px 16px;
+    border-radius: 999px;
+    cursor: pointer;
+    width: 50%;
+}
+
+.donation-toggle-btn.is-active {
+    background: var(--color-text-white);
+    color: var(--color-secondary);
+}
+
+.donation-amount-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.donation-amount-item {
+    width: 100%;
+    text-align: left;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    background: transparent;
+    color: var(--color-text-white);
+    padding: 10px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    cursor: pointer;
+}
+
+.donation-amount-item.is-active {
+    border-color: #ffffff;
+    background: var(--color-text-white);
+}
+
+.donation-amount-item.is-active span{
+    color: var(--color-secondary);
+}
+
+.donation-amount-main {
+    font-size: 16px;
+    font-weight: var(--font-weight-semibold);
+}
+
+.donation-amount-sub {
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+.donation-amount-desc {
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+.donation-other-input {
+    width: 100%;
+    height: 44px;
+    border-radius: 12px;
+    border: none;
+    padding: 0 14px;
+    font-size: 14px;
+    font-family: var(--font-body);
+}
+
+.donation-other-input:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(2, 13, 25, 0.2);
+}
+
+.donation-add-cart-btn {
+    background-color: transparent;
+    border: 1px solid var(--color-text-white);
+}
+
+.donation-add-cart-btn:hover{
+    color: var(--color-text-white);
+}
+
+.donation-primary-btn:hover {
+    color: var(--color-text-white);
+}
+
+.donation-faq {
+    font-size: 12px;
+    text-align: center;
+    opacity: 0.9;
+}
+
+.reminder-popup-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(2, 13, 25, 0.06);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: var(--color-text-white);
+    z-index: 2;
+}
+
+.reminder-popup-close:hover {
+    background: rgba(2, 13, 25, 0.12);
+}
+
 @media only screen and (max-width: 880px) {
     .hero-play-sec {
         width: 85%;
@@ -628,6 +972,19 @@
         width: calc((100vw - 90px) / 2);
         min-width: calc((100vw - 90px) / 2);
     }
+
+    .subscribe-form p {
+        width: 100%;
+    }
+
+    .reminder-popup {
+        border-radius: 24px;
+    }
+
+    .donation-add-cart-btn, .donation-primary-btn{
+        font-size: 16px;
+        padding: 0px 15px;
+    }
 }
 
 @media (max-width: 480px) {
@@ -681,5 +1038,9 @@
 
     .latest-news-detail {
         border-left: none;
+    }
+
+    .reminder-popup-left{
+        display: none;
     }
 }
