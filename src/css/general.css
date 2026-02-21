@@ -270,7 +270,7 @@ footer {
 }
 
 .footer-heading {
-    font-size: 22;
+    font-size: 22px;
     line-height: 32px;
     font-weight: var(--font-weight-medium);
     font-family: var(--font-heading);
@@ -644,12 +644,18 @@ footer {
 
 @media only screen and (max-width: 480px) {
     .h2-title {
-        font-size: 42px;
-        line-height: 52px;
+        font-size: 28px;
+        line-height: 38px;
+    }
+
+    .h3-title {
+        font-size: 21px;
+        line-height: 32px;
     }
 
     .global-text {
-        font-size: 18px;
+        font-size: 14px;
+        line-height: 24px;
     }
 
     .top-header-contact {
@@ -690,12 +696,38 @@ footer {
     }
 
     .global-hero-section h1 {
-        font-size: 45px;
-        line-height: 55px;
+        font-size: 36px;
+        line-height: 46px;
     }
 
-    .container{
+    .container {
         padding-left: 20px;
         padding-right: 20px;
+    }
+
+    .section-badge {
+        font-size: 12px;
+    }
+
+    .btn {
+        font-size: 16px;
+        height: 50px;
+    }
+
+    .supporting-box-info h6{
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .supporting-box-info span{
+        font-size: 18px;
+    }
+
+    .footer-heading{
+        font-size: 18px;
+    }
+
+    .footer-list li a, .news-letter-desc, .footer-copy-right, .footer-copy-right a, .footer-policy li a{
+        font-size: 14px;
     }
 }

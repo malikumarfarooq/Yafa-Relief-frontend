@@ -7,6 +7,10 @@
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
     <link rel="stylesheet" href="./src/css/home.css">
 
     <title>Home - Yafa Relief</title>
@@ -104,80 +108,54 @@
         </div>
     </header>
 
-    <section class="home-hero d-flex flex-column align-items-center justify-content-center">
-        <div class="hero-video-overlay" id="heroVideoOverlay" aria-hidden="true">
-            <video id="heroVideo" playsinline muted controls style="display: none;"></video>
-            <div class="hero-video-youtube" id="heroVideoYoutube"></div>
-            <button type="button" class="hero-video-close" id="heroVideoClose" aria-label="Close video">
-                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M24 8L8 24M8 8L24 24" stroke="white" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round" />
-                </svg>
-            </button>
-        </div>
-
-        <div class="container position-relative">
-            <div class="hero-content" id="heroContent">
-                <div class="hero-slides">
-                    <div class="hero-slide active" data-slide="0" data-video-src="./src/videos/slide.mp4">
-                        <img src="./src/icons/global-hero-heart.svg" alt="">
-                        <h1 class="h1-title">Saving Lives Today. <span>Empowering</span> Futures Tomorrow.</h1>
-                        <div class="d-flex align-items-center gap-3 hero-play-sec mt-4">
-                            <div class="hero-play-btn" id="heroPlayBtn" role="button" tabindex="0"
-                                aria-label="Play video">
-                                <img src="./src/images/hero-play.png" alt="">
-                            </div>
-                            <div class="">
-                                <p class="global-text text-white">
-                                    When crisis strikes, Yafa Relief delivers immediate humanit-arian aid — providing
-                                    urgent medical
-                                    care, essential supplies, and lasting hope to communities in need.
-                                </p>
-                                <a href="#"
-                                    class="btn d-flex justify-content-center align-items-center gap-2 mt-3">Donate Now
-                                    <img src="./src/icons/btn-arrow.svg" alt=""></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="hero-slide" data-slide="1" data-video-src="./src/videos/slide.mp4">
-                        <img src="./src/icons/global-hero-heart.svg" alt="">
-                        <h1 class="h1-title">Together We <span>Deliver</span> Hope &amp; Relief.</h1>
-                        <div class="d-flex align-items-center gap-3 hero-play-sec mt-4">
-                            <div class="hero-play-btn" role="button" tabindex="0" aria-label="Play video">
-                                <img src="./src/images/hero-play.png" alt="">
-                            </div>
-                            <div class="">
-                                <p class="global-text text-white">
-                                    From emergency response to long-term recovery, we stand with families and
-                                    communities
-                                    to restore dignity and build a safer tomorrow.
-                                </p>
-                                <a href="#"
-                                    class="btn d-flex justify-content-center align-items-center gap-2 mt-3">Donate Now
-                                    <img src="./src/icons/btn-arrow.svg" alt=""></a>
-                            </div>
-                        </div>
-                    </div>
+    <div class="sliderContainer">
+        <div class="banner-slider single-item">
+            <div class="item slide-no-1">
+                <div class="home-slider-description">
+                    <div class="slider-maintitle">PROJECTS</div>
+                    <div class="slider-title">Relief<br> without borders</div>
+                    <div class="silder-subtitle">Qurban 2023</div>
+                    <button class="silder-btn">Make a donation</button>
                 </div>
             </div>
-            <div class="hero-slider-btn d-flex flex-column justify-content-center align-items-center gap-3">
-                <button type="button" id="heroSliderPrev" aria-label="Previous slide">
-                    <svg width="31" height="18" viewBox="0 0 31 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path fill-rule="evenodd" clip-rule="evenodd"
-                            d="M16.8878 0.670324C16.4584 0.241116 15.8762 0 15.2691 0C14.662 0 14.0798 0.241116 13.6504 0.670324L0.698947 13.6218C0.48028 13.833 0.305863 14.0857 0.185874 14.365C0.0658859 14.6443 0.00272806 14.9447 8.64419e-05 15.2487C-0.00255518 15.5527 0.0553728 15.8542 0.170489 16.1356C0.285605 16.4169 0.455605 16.6725 0.670569 16.8875C0.885533 17.1025 1.14116 17.2725 1.42252 17.3876C1.70389 17.5027 2.00537 17.5606 2.30936 17.558C2.61335 17.5553 2.91378 17.4922 3.1931 17.3722C3.47242 17.2522 3.72505 17.0778 3.93625 16.8591L15.2691 5.52628L26.602 16.8591C27.0338 17.2762 27.6121 17.5069 28.2124 17.5017C28.8127 17.4965 29.3869 17.2557 29.8114 16.8312C30.2358 16.4068 30.4766 15.8325 30.4818 15.2322C30.4871 14.6319 30.2563 14.0536 29.8393 13.6218L16.8878 0.670324Z"
-                            fill="white" />
-                    </svg>
-                </button>
-                <button type="button" id="heroSliderNext" aria-label="Next slide">
-                    <svg width="31" height="18" viewBox="0 0 31 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path fill-rule="evenodd" clip-rule="evenodd"
-                            d="M16.8878 16.8878C16.4584 17.317 15.8762 17.5581 15.2691 17.5581C14.662 17.5581 14.0798 17.317 13.6504 16.8878L0.698947 3.93625C0.48028 3.72505 0.305863 3.47242 0.185874 3.1931C0.0658859 2.91378 0.00272806 2.61335 8.64419e-05 2.30936C-0.00255518 2.00537 0.0553728 1.70389 0.170489 1.42252C0.285605 1.14116 0.455605 0.885532 0.670569 0.670568C0.885533 0.455604 1.14116 0.285604 1.42252 0.170488C1.70389 0.0553717 2.00537 -0.00255518 2.30936 8.64434e-05C2.61335 0.00272807 2.91378 0.0658859 3.1931 0.185874C3.47242 0.305863 3.72505 0.480279 3.93625 0.698946L15.2691 12.0318L26.602 0.698946C27.0338 0.281901 27.6121 0.0511364 28.2124 0.0563528C28.8127 0.0615691 29.3869 0.302349 29.8114 0.726835C30.2358 1.15132 30.4766 1.72555 30.4818 2.32584C30.4871 2.92613 30.2563 3.50445 29.8393 3.93625L16.8878 16.8878Z"
-                            fill="white" />
-                    </svg>
-                </button>
+            <div class="item slide-no-2">
+                <div class="home-slider-description">
+                    <div class="slider-maintitle">PROJECTS</div>
+                    <div class="slider-title">Relief<br> without borders 2</div>
+                    <div class="silder-subtitle">Qurban 2023</div>
+                    <button class="silder-btn">Make a donation</button>
+                </div>
+            </div>
+            <div class="item slide-no-3">
+                <div class="home-slider-description">
+                    <div class="slider-maintitle">PROJECTS</div>
+                    <div class="slider-title">Relief<br> without borders 3</div>
+                    <div class="silder-subtitle">Qurban 2023</div>
+                    <button class="silder-btn">Make a donation</button>
+                </div>
+            </div>
+            <div class="item slide-no-4">
+                <div class="home-slider-description">
+                    <div class="slider-maintitle">PROJECTS</div>
+                    <div class="slider-title">Relief<br> without borders 4</div>
+                    <div class="silder-subtitle">Qurban 2023</div>
+                    <button class="silder-btn">Make a donation</button>
+                </div>
             </div>
         </div>
-    </section>
+        <div class="progressBarContainer">
+            <div class="item baritem"><span data-slick-index="0" class="progressBar"><span class="progressText">QURBAN
+                        2023</span><span class="inProgress inProgress0"></span></span></div>
+            <div class="item baritem"><span data-slick-index="1" class="progressBar"><span class="progressText">MISSION
+                        FOR
+                        VISION</span><span class="inProgress inProgress1"></span></span></div>
+            <div class="item baritem"><span data-slick-index="2" class="progressBar"><span class="progressText">BUILD A
+                        WATERWELL</span><span class="inProgress inProgress2"></span></span></div>
+            <div class="item baritem"><span data-slick-index="3" class="progressBar"><span class="progressText">HEAL THE
+                        SICK</span><span class="inProgress inProgress3"></span></span></div>
+        </div>
+
+    </div>
 
     <section class="commitment-section">
         <div class="container position-relative">
@@ -466,19 +444,19 @@
                                 alt="">Solidarity</span>
                     </div>
                     <div class="row">
-                        <div class="col-lg-4">
+                        <div class="col-md-4">
                             <div class="core-values-box">
                                 <h3>662+</h3>
                                 <span>Children Educated</span>
                             </div>
                         </div>
-                        <div class="col-lg-4 mt-lg-0 mt-4">
+                        <div class="col-md-4 mt-md-0 mt-4">
                             <div class="core-values-box">
                                 <h3>276k+</h3>
                                 <span>liters of water</span>
                             </div>
                         </div>
-                        <div class="col-lg-4 mt-lg-0 mt-4">
+                        <div class="col-md-4 mt-md-0 mt-4">
                             <div class="core-values-box">
                                 <h3>33k+</h3>
                                 <span>Meals delivered</span>
@@ -816,8 +794,8 @@
         </div>
     </footer>
 
-     <!-- Reminder Popup: shown on first page load -->
-     <div class="reminder-popup-backdrop" id="reminderPopup" aria-hidden="true">
+    <!-- Reminder Popup: shown on first page load -->
+    <div class="reminder-popup-backdrop" id="reminderPopup" aria-hidden="true">
         <div class="reminder-popup" role="dialog" aria-modal="true" aria-labelledby="reminderPopupTitle">
             <button type="button" class="reminder-popup-close" data-reminder-close aria-label="Close reminder popup">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -919,18 +897,16 @@
                     <div class="donation-amount-list mt-3">
                         <button type="button" class="donation-amount-item is-active" data-amount="80">
                             <p class="mb-0 d-flex align-items-center gap-3">
-                                <span
-                                    class="donation-amount-main">$80</span> 
-                                    <span class="donation-amount-sub">(Eighty Dollar)</span>
-                                </p>
+                                <span class="donation-amount-main">$80</span>
+                                <span class="donation-amount-sub">(Eighty Dollar)</span>
+                            </p>
                             <span class="donation-amount-desc">Winter set for one child</span>
                         </button>
                         <button type="button" class="donation-amount-item" data-amount="200">
                             <p class="mb-0 d-flex align-items-center gap-3">
-                                <span
-                                    class="donation-amount-main">$200</span> 
-                                    <span class="donation-amount-sub">(Two Hundred Dollar)</span>
-                                </p>
+                                <span class="donation-amount-main">$200</span>
+                                <span class="donation-amount-sub">(Two Hundred Dollar)</span>
+                            </p>
                             <span class="donation-amount-desc">Winter Protection / Mother and Child</span>
                         </button>
                         <button type="button" class="donation-amount-item" data-amount="400">
@@ -965,6 +941,8 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
         crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
     <script src="./src/js/header.js"></script>
     <script src="./src/js/hero-video-slider.js"></script>
     <script src="./src/js/stories-slider.js"></script>
